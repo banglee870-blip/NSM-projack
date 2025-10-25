@@ -1,0 +1,32 @@
+
+==== Analysis Run - 2025-10-16 23:18:26.663179 ====
+[PyShark] Reading pcap/sample.pcap
+  Total packets: 15
+  Top protocols: [('ICMP', 5), ('TCP', 5), ('UDP', 5)]
+[Scapy] Deep analyzing pcap/sample.pcap
+  Unique Source IPs: 7
+  Unique Destination IPs: 11
+  Top TCP ports: [(80, 5)]
+  Top UDP ports: [(53, 5)]
+[Detection] Suspicious activity found:
+  - High traffic volume from 10.0.0.5 (5 pkts)
+  - High traffic volume from 172.16.0.2 (5 pkts)
+==== done ====
+==== End of Report ====
+
+
+==== Analysis Run - 2025-10-16 23:23:02.875573 ====
+[PyShark] Reading pcap/live_capture_20251016_232251.pcap
+  Total packets: 47
+  Top protocols: [('TCP', 27), ('TLS', 14), ('DNS', 6)]
+[Scapy] Deep analyzing pcap/live_capture_20251016_232251.pcap
+  Unique Source IPs: 4
+  Unique Destination IPs: 4
+  Top TCP ports: [(443, 19), (56796, 11), (56794, 9), (60676, 2)]
+  Top UDP ports: [(53, 3), (57748, 2), (44822, 1)]
+[Detection] Suspicious activity found:
+  - High traffic volume from 10.0.2.15 (22 pkts)
+  - High traffic volume from 3.233.158.26 (20 pkts)
+==== done ====
+==== End of Report ====
+

@@ -1,0 +1,11 @@
+==== NSM Projack - Analysis Report ====
+[PyShark]
+  Packets scanned: 0
+  Top protocols: []
+
+[Scapy]
+  Total packets: 0
+  Top source IPs: []
+  Protocol breakdown: []
+
+==== End of Report ====

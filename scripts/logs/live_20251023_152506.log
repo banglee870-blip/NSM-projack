@@ -1,0 +1,29 @@
+===== NSM LIVE CAPTURE REPORT =====
+Duration : 10 seconds
+Total Pkts: 16
+
+Top Source IP:
+  10.0.2.15  (7 pkts)
+  3.233.158.111  (5 pkts)
+  104.18.39.21  (4 pkts)
+
+Top Destination IP:
+  10.0.2.15  (9 pkts)
+  3.233.158.111  (4 pkts)
+  104.18.39.21  (3 pkts)
+
+Top Ports:
+  Port 443  (7 pkts)
+  Port 39280  (5 pkts)
+  Port 37852  (4 pkts)
+
+Protocol Count:
+  Proto 6  (16 pkts)
+
+DNS Queries:
+
+HTTP Hosts:
+
+--------------------------------
+Saved PCAP : pcap/live_20251023_152506.pcap
+Saved LOG  : logs/live_20251023_152506.log

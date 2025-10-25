@@ -1,0 +1,11 @@
+==== NSM Projack - Analysis Report ====
+[PyShark]
+  Packets scanned: 22
+  Top protocols: [('TCP', 11), ('TLS', 7), ('DNS', 4)]
+
+[Scapy]
+  Total packets: 22
+  Top source IPs: [('10.0.2.15', 10), ('172.64.155.209', 7), ('172.64.148.235', 2), ('10.0.2.3', 2), ('3.233.158.25', 1)]
+  Protocol breakdown: [('IP', 22)]
+
+==== End of Report ====

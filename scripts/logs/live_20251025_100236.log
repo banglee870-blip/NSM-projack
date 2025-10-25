@@ -1,0 +1,14 @@
+----- LIVE CAPTURE REPORT -----
+Duration   : 10 seconds
+Interface  : eth0
+Total Pkts : 3
+
+Top Src IP : 172.64.148.235 (2 packets)
+Top Dst IP : 10.0.2.15 (2 packets)
+Top Port   : TCP/UDP (39118)
+
+DNS Query  : -
+--------------------------------
+Saved PCAP  : pcap/live_20251025_100236.pcap
+Saved LOG   : logs/live_20251025_100236.log
+--------------------------------
